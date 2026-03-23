@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**txant/txant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Tom</h1>
+<h3 align="center">Software Developer | IT GUY</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Connect with me
+- 🌍 Website: https://SOON  
+- 🐦 Twitter: @makiss8  
+- 💬 Discord:   
+    
+
+---
+
+### 💻 Tech Stack
+
+<p align="center">
+ 
+</p>
+
+---
+
+### 🧠 About Me
+
+```python
+class MrTom:
+    def __init__(self):
+       
+        self.languages = ["C#", "Java", "APIS"]
+        self.databases = ["MySQL", "MongoDB",]
+        self.interests = ["Blockchain", "Security", "Protect and streamline IT infrastructure "]
+```
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+   
+</p>
+
+---
+
+### ⚡ Fun Fact
+> I like building things that scale ⚙️
