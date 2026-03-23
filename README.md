@@ -26,7 +26,7 @@
 class MrTom:
     def __init__(self):
        
-        self.languages = ["C#", "Java", "APIS"]
+        self.languages = ["C#", "Java", "API"]
         self.databases = ["MySQL", "MongoDB",]
         self.interests = ["Blockchain", "Security", "Protect and streamline IT infrastructure "]
 ```
